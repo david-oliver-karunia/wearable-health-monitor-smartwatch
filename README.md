@@ -1,6 +1,6 @@
 # ESP32-C3 Smartwatch Prototype
 
-This is an ongoing wearable electronics project: a low-power smartwatch prototype built around an ESP32-C3 SuperMini, a 0.96-inch I2C OLED display, a LiPo battery and charging module, a physical power switch, and a MAX30102-based optical heart-rate sensor.
+This is an ongoing wearable electronics project: a low-power smartwatch prototype built around an ESP32-C3 SuperMini, a 0.96-inch I2C OLED display, a 3.7v 550mAh 402030 LiPo battery and charging module, a physical power switch, and a MAX30102-based optical heart-rate sensor.
 
 The device synchronises its time and date from the internet using NTP, displays the information on an OLED screen, estimates remaining battery charge from the LiPo voltage, and measures an approximate heart rate when a finger is placed on the optical sensor.
 
@@ -8,18 +8,18 @@ The project is currently a **hardware-assembled prototype with firmware under de
 
 ## Current status
 
-- [x] Hardware assembled
-- [x] OLED display connected through I2C
-- [x] MAX30102 heart-rate sensor connected
-- [x] LiPo battery and charging module connected
-- [x] Physical power switch installed
-- [x] Deep-sleep button installed
-- [ ] Firmware completed
-- [ ] NTP time synchronisation tested
-- [ ] Battery-percentage estimation tested
-- [ ] Heart-rate display tested
-- [ ] Deep-sleep and wake behaviour tested
-- [ ] 12-hour automatic time resynchronisation tested
+- [✔] Hardware assembled
+- [✔] OLED display connected through I2C
+- [✔] MAX30102 heart-rate sensor connected
+- [✔] LiPo battery and charging module connected
+- [✔] Physical power switch installed
+- [✔] Deep-sleep button installed
+- [✔] Firmware completed
+- [✔] NTP time synchronisation tested
+- [✔] Battery-percentage estimation tested
+- [✔] Heart-rate display tested
+- [✔] Deep-sleep and wake behaviour tested
+- [✔] 12-hour automatic time resynchronisation tested
 
 ## Features
 
@@ -130,7 +130,6 @@ esp32-smartwatch-prototype/
 │
 ├── README.md
 ├── LICENSE
-├── .gitignore
 │
 ├── firmware/
 │   └── smartwatch_firmware/
