@@ -1,6 +1,6 @@
 # ESP32-C3 Smartwatch Prototype
 
-This is an ongoing wearable electronics project: a low-power smartwatch prototype built around an ESP32-C3 SuperMini, a 0.96-inch I2C OLED display, a 3.7v 550mAh 402030 LiPo battery and charging module, a physical power switch, and a MAX30102-based optical heart-rate sensor.
+This is a wearable electronics project: a low-power smartwatch prototype built around an ESP32-C3 SuperMini, a 0.96-inch I2C OLED display, a 3.7v 550mAh 402030 LiPo battery and charging module, a physical 3 pin power switch and a button, plus a MAX30102-based optical heart-rate sensor.
 
 The device synchronises its time and date from the internet using NTP, displays the information on an OLED screen, estimates remaining battery charge from the LiPo voltage, and measures an approximate heart rate when a finger is placed on the optical sensor.
 
@@ -139,7 +139,6 @@ esp32-smartwatch-prototype/
 │   ├── wiring.md
 │   ├── bill_of_materials.md
 │   ├── operation.md
-│   ├── firmware_plan.md
 │   └── limitations.md
 │
 ├── hardware/
